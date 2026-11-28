@@ -58,13 +58,14 @@ Predictive modeling to assess recovery paths for TBI patients. Integrates patien
 
 ## Software & Research Tools
 
-### **ToxBase: Open-Source Platform for Standardized Toxicology Data**
-**Tech Stack:** Python, Flask, SQLAlchemy, SQL
+### **ToxBase: A Standard Structure for Toxicology Studies**
+**Tech Stack:** Python, Flask, SQLAlchemy, SQLite
 
-A web application addressing data fragmentation in toxicology. ToxBase implements a hierarchical data model (Study → Animal Model → Dose Group → Outcome) to standardize disparate formats.
-* **Features:** Controlled vocabularies for dose units/routes and a dynamic metadata system for custom fields.
-* **Impact:** Facilitates cross-study comparisons for regulatory submissions and enables robust meta-analyses for benchmark dose estimation.
-* **Research Relevance:** Directly supports my work in Bayesian prior elicitation by providing high-quality, structured data.
+Toxicology results are published in many layouts. ToxBase records a study in with a hierarchy so a new experiment and a published one can be kept in the same fields. The Carcinogenic Potency Database is loaded into it: 1,547 chemicals and 23,003 experiments, with each published TD50 kept as reported.
+
+* **Features:** Guided entry for a new study, controlled vocabularies for sex, dose units, and route, custom fields, chemical pages grouped by paper, a dose-response explorer, and CSV export of one experiment.
+* **Impact:** The CPDB load makes that comparison possible across chemicals, species, and routes, with dose, tumor count, animals examined, and the published potency.
+* **Research Relevance:** Those structured dose-response counts support work in Bayesian prior elicitation.
 
 [View on GitHub](https://github.com/TrevorWrobleski/ToxBase)
 
