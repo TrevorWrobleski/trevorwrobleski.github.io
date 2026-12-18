@@ -17,6 +17,19 @@ Developing a camera-and-microphone system that identifies bird feeder visitors a
 
 **Long-Term Goal:** Contribute reliable field observations to studies of seasonal occurrence and migration timing, supporting wildlife conservation.
 
+[View Project Page](https://trevorwrobleski.github.io/littlesparrow.github.io/)
+
+### **Didymus (Proposal): Paired Bayesian Evaluation for Switching AI Models**
+**Tech Stack:** Python, NumPy, SciPy, Matplotlib, JavaScript, Hierarchical Bayesian Modeling
+
+A proposed tool that turns benchmark runs into a keep-or-switch recommendation for each kind of work, with the probability behind it and the credits a switch would save. Prompted by Viktor’s July 2026 benchmark, where GPT-5.6 Sol and Claude Fable 5 tied at 76% (adjusted) while Fable cost nearly three times as much.
+
+* **Paired Comparison:** Separates real differences from noise by comparing models on the same tasks, weighting missed results and needless messages by what each costs.
+* **Regimes and Partial Pooling:** Recognizes kinds of work, identifiable before a task starts, where a different model wins by more than noise. Small categories borrow strength from the rest.
+* **Pricing and Test Planning:** Prices each decision as credits saved against expected quality lost, and flags where more tests would best settle a close call.
+* **Key Findings:** In an early, limited simulation, averaging over the between-kind spread instead of plugging in a point estimate cut harmful switch recommendations from 21% to 8% of runs.
+
+[View Project Page](https://trevorwrobleski.github.io/Didymus/) | [View on GitHub](https://github.com/TrevorWrobleski/Didymus)
 
 ### **Vincero Monopoly POMDP: Bayesian Simulation Engine**
 **Tech Stack:** Python, NumPy, Gymnasium, Stable-Baselines3 (PPO)
