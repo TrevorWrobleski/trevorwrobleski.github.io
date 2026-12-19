@@ -56,7 +56,8 @@ I am a PhD candidate in statistics at the London School of Economics, interested
 - **ST205 – Sample Surveys and Experiments** [seminar compendium](https://github.com/TrevorWrobleski/SampleSurveysExperiments)
 - **ST211 – Applied Linear and Logistic Regression** [workshop compendium](https://github.com/TrevorWrobleski/LinearLogisticRegression)
 
-*Highly Commended, LSE Teaching Award, 2026*
+*Highly Commended, LSE Teaching Award, Spring 2026*
+*Departmental Commendation, LSE Teaching Award, Autumn 2026*
 
 ---
 
