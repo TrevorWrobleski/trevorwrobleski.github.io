@@ -34,7 +34,7 @@ A proposed tool that turns benchmark runs into a keep-or-switch recommendation f
 ### **Vincero Monopoly POMDP: Bayesian Simulation Engine**
 **Tech Stack:** Python, NumPy, Gymnasium, Stable-Baselines3 (PPO)
 
-A rules-exact Monopoly simulation built on a Partially Observable Markov Decision Process (POMDP) architecture. The core contribution is a **Monte Carlo win probability estimator** that answers: *Given the current board — each player's cash, properties, and buildings — what is each player's probability of winning?*
+A rules-exact Monopoly simulation built on a Partially Observable Markov Decision Process (POMDP) architecture. The core contribution is a Monte Carlo win probability estimator that answers: *Given the current board — each player's cash, properties, and buildings — what is each player's probability of winning?*
 
 * **Win Probability Estimation:** Specify any board state (cash holdings, property ownership, building counts) for all players via the `ScenarioBuilder`, and the estimator rolls out hundreds of simulated games — sampling hidden deck permutations and latent opponent risk profiles — to produce P(win \| state) for each player. Parameter sweeps reveal how sensitive these probabilities are to changes in cash, position, or development.
 * **POMDP Architecture:** Models Monopoly with genuine information asymmetry — hidden deck order and latent opponent aggressiveness (θ ∈ [0,1]) — rather than treating it as a fully observable optimization problem.
