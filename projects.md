@@ -5,15 +5,16 @@
 ## Machine Learning & AI
 
 ### **Little Sparrow: Edge Wildlife Monitoring with Calibrated Bird Identification**
-**Tech Stack:** Python, PyTorch, BioCLIP 2, YOLO11, SQLite  
+**Tech Stack:** Python, PyTorch, BioCLIP 2, YOLO11, BirdNET, SQLite, FFmpeg  
 **Deployment Target:** NVIDIA Jetson Orin Nano via ONNX/TensorRT
 
 Developing a camera-and-microphone system that identifies bird feeder visitors and consolidates video detections into animal visits. The intended record resembles a naturalist’s notebook: a life list, and daily and seasonal activity.
 
 - **Vision Pipeline:** Motion-gated detection combines YOLO11 boxes with supplementary motion regions. Small animal-type and bird-species classifiers share frozen BioCLIP 2 embeddings.
-- **Calibrated Species Identification:** Temperature scaling and species-level abstention distinguish named birds from unsupported identifications. Photograph evaluations achieved 95% precision among named-species predictions.
+- **Four-Region Species Model:** Trained on December 19, 2026, one classifier has 878 outputs covering 877 species across four regions: East, West, Central (Plains and Texas), and Britain to Poland. Training used 476,355 photographs. A regional setting keeps the names that belong in that place.
+- **Calibrated Species Identification:** Temperature scaling and species-level abstention distinguish named birds from unsupported identifications. On held-out photographs, named-species precision is about 95% in each region (East 95.1%, West 95.1%, Central 95.0%, and Britain to Poland 95.0%). These are held-out photograph results. Yard accuracy is a separate evaluation.
+- **Annotated Video Pipeline:** Completed on December 24, 2026, the pipeline produces an annotated film of each clip with its soundtrack, a visitor list, and common names on the cards.
 - **Visit-Level Records:** Tracking consolidates detections into SQLite records containing images, predictions, confidence trajectories, human corrections, and model versions. These support ecological summaries and a reviewed dataset for future model updates.
-- **Ongoing Development:** Visit-level audio corroboration for visually hard-to-distinguish bird pairs.
 
 **Long-Term Goal:** Contribute reliable field observations to studies of seasonal occurrence and migration timing, supporting wildlife conservation.
 
