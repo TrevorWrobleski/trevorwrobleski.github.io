@@ -94,7 +94,7 @@ Built a desktop application to support human interpreters with live transcriptio
 - **Translation and Review:** Processes token-budgeted source chunks without input truncation. End-token checks, bounded retries, and explicit failure markers identify incomplete output. Glossary entries provide recognition hints and flag missing preferred translations without forcing substitutions.
 - **Local Execution and Records:** Whisper runs through MLX on Apple silicon or CTranslate2 on CPU/CUDA. Session journals retain transcript revisions, warnings, processing times, and model settings.
 
-[View Project Page](rexicon.definitivetranslation.com)
+[View Project Page](https://rexicon.definitivetranslation.com)
 
 ### **Kentucky Derby Color Palettes**
 **Tech Stack:** R, ggplot2
