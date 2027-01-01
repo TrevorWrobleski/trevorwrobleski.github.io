@@ -75,7 +75,7 @@ Predictive modeling to assess recovery paths for TBI patients. Integrates patien
 ### **ToxBase: A Standard Structure for Toxicology Studies**
 **Tech Stack:** Python, Flask, SQLAlchemy, SQLite
 
-Toxicology results are published in many layouts. ToxBase records a study in with a hierarchy so a new experiment and a published one can be kept in the same fields. The Carcinogenic Potency Database is loaded into it: 1,547 chemicals and 23,003 experiments, with each published TD50 kept as reported.
+Toxicology results are published in many layouts. ToxBase stores each study in a hierarchy so that a new experiment and a published one can use the same fields. The Carcinogenic Potency Database is loaded into it: 1,547 chemicals and 23,003 experiments, with each published TD50 kept as reported.
 
 * **Features:** Guided entry for a new study, controlled vocabularies for sex, dose units, and route, custom fields, chemical pages grouped by paper, a dose-response explorer, and CSV export of one experiment.
 * **Impact:** The CPDB load makes that comparison possible across chemicals, species, and routes, with dose, tumor count, animals examined, and the published potency.
@@ -116,7 +116,7 @@ An R package offering visualization palettes inspired by the pageantry of the Ke
 * **Gilman Scholarship** – Awarded for academic achievement to support research in Ghana.
 
 **Honors & Distinctions**
-* **LSE Teaching Award, Highly Commended** – Recognition for excellence in undergraduate teaching, 2026.
+* **LSE Teaching Awards (2026)** – Departmental Commendation (Autumn 2026) and Highly Commended (Spring 2026) for excellence in undergraduate teaching.
 * **Schwarzman College, Outstanding Capstone Award** – Recognition for my master's thesis at Tsinghua University.
 * **Phi Beta Kappa** – Inducted into America's oldest academic honor society.
 * **University Honors** – Graduated with distinction from Johns Hopkins University.
